@@ -1,12 +1,11 @@
 # Throttle docs
 
-Throttle cuts your AI bill. It tests your AI calls against cheaper models,
-closed or open, on your own traffic, and moves the ones that do the job as
-well for less. If a cheaper model errors or gives a broken answer, the request
-goes back to the API on its own.
+**Switch AI models without breaking your agent.** Throttle gives your current
+model and a new one the same requests, then shows every request where the new
+model calls the wrong tool.
 
-The docs live with the code for now:
+The docs live with the code:
 
 - **Code and docs:** [github.com/KushagraKanaujia/throttle](https://github.com/KushagraKanaujia/throttle)
-- **Website:** [throttle-pro.com](https://throttle-pro.com)
+- **Website:** [throttle-pro.com](https://www.throttle-pro.com)
 - **Contact:** kush@throttle-pro.com
